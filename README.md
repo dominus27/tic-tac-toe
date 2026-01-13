@@ -1,4 +1,5 @@
 PRIVACY POLICY
+
 Tic-Tac-Toe Ultimate - Privacy Policy
 Last Updated: January 2026
 Our Commitment to Privacy
